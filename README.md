@@ -26,6 +26,7 @@ This is a list of resources which coastal engineers and scientists might find us
   - [New Zealand](#new-zealand)
   - [USA](#usa)
   - [Europe](#europe)
+  - [Middle East](#middle-east)
 - [Community](#community)
 - [Related lists](#related-lists)
 
@@ -164,6 +165,9 @@ If you have any resources that could be useful for coastal engineers and scienti
 - 🆕 [National Network of Regional Coastal Monitoring Programmes](https://coastalmonitoring.org/): The Network collects coastal monitoring data across six regional programs.
 - [Channel Coast Observatory](https://www.channelcoast.org/ccoresources/): Beach profiles, wave and tide data, model predictions for several sites around the UK.
 - [Ruessink et al, 2019](https://zenodo.org/record/2635416): A multi-year data set of beach-foredune topography and environmental forcing conditions at Egmond aan Zee, the Netherlands.
+
+### Middle East
+- 🆕 [taza-ae/dubai-coastline](https://github.com/taza-ae/dubai-coastline): Dubai's shoreline for almost every year from 1984 to 2026 as GeoJSON, traced from Landsat and Sentinel-2 (water indices, sea pixels connected to the Gulf), with a table of land added per reclamation zone (Palm Jumeirah, Palm Jebel Ali, The World, Dubai Islands, Jebel Ali port) and the build scripts.
 
 ## Community
 - [Coastal List](https://groups.google.com/a/udel.edu/forum/#!categories/coastal_list): Possibly the largest coastal engineer/scientist mailing list with over 6800 subscribers. Run by the University of Delware, job ads, student opportunities, workshops, training courses and conferences are all posted here.
